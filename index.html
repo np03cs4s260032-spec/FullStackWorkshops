@@ -1,58 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="styles.css">
-	<title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Platform | Nitika</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
 </head>
 <body>
-	<header>
-		<nav>
-			<ul id="nav-list">
-  				<li><a href="">Home</a></li>
-  				<li><a href="#full-stack-article">Courses</a></li>
-  				<li><a href="">Favourite</a></li>
-  				<li><a href="">Contact</a></li>
-  				<li><a href="">About</a></li>
-			</ul>
-		</nav>
-	</header>
-	<main>
-		<section>
-			<article id="full-stack-article">
-				<h3>Full Stack Development</h3>
-				<p>Full-stack development means building both the front end of a website or app—the parts users see and interact with—and the back end, which handles data, accounts, and server operations. A full-stack developer can work across both sides, using tools such as HTML, CSS, and JavaScript for the front end, and languages or frameworks such as Python, Node.js, or Java for the back end.</p>
-			</article>
-			<article>
-				<h3>Concept of AI</h3>
-				<p>AI (artificial intelligence) is the ability of computers to do tasks that usually require human intelligence, such as understanding language, recognizing images, learning from information, and making decisions. For example, a voice assistant uses AI to understand a spoken request and respond.</p>
-			</article>
-			<article>
-				<h3>Object-oriented design and programming</h3>
-				<p>Object-oriented design and programming (OOD/OOP) is a way to plan and build software by organizing it around objects—units that combine data and the actions that work on that data.</p>
-			</article>
-		</section>
-		<section>
-			<video width="400" controls>
-  				<source src="mov_bbb.mp4" type="video/mp4">
- 				<source src="mov_bbb.ogg" type="video/ogg">
-  				Your browser does not support HTML video.
-			</video>
-		</section>
-		<section>
-			<audio controls>
-   				<source src="horse.ogg" type="audio/ogg">
-  				<source src="horse.mp3" type="audio/mpeg">
-				Your browser does not support the audio element.
-			</audio>
-		</section>
-		<section>
-			<img src="https://wallpaperaccess.com/full/278091.jpg">
-		</section>
-	</main>
-	<footer>
-		
-	</footer>
+
+  <header>
+    <h1>Learning Platform</h1>
+    <p>Created by Nitika Maharjan | Computing Student, Herald College</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#tutorials">Tutorials</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#about">About Me</a></li>
+    </ul>
+  </nav>
+
+  <div class="layout">
+
+    <main>
+
+      <section id="courses">
+        <h2>Courses</h2>
+        <div class="cards">
+          <article>
+            <img src="C:\Users\nitik\OneDrive\Pictures\Saved Pictures\is_web_development_good_career.avif" alt="Web development course">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, Flexbox and Grid.</p>
+          </article>
+          <article>
+            <img src="C:\Users\nitik\OneDrive\Pictures\Saved Pictures\Java_(programming_language)-Logo.wine.png" alt="Java programming course">
+            <h3>Java</h3>
+            <p>Learn classes, objects and inheritance.</p>
+          </article>
+          <article>
+            <img src="C:\Users\nitik\OneDrive\Pictures\Saved Pictures\OIP.jpg" alt="Python programming course">
+            <h3>Python</h3>
+            <p>Learn variables, loops and functions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tutorials">
+        <h2>Tutorials</h2>
+        <article>
+          <h3>How to build a web page</h3>
+          <ol>
+            <li>Write the HTML structure.</li>
+            <li>Style it with CSS.</li>
+            <li>Use Flexbox and Grid for layout.</li>
+            <li>Add media queries.</li>
+          </ol>
+        </article>
+      </section>
+
+      <section id="media">
+        <h2>Media</h2>
+        <figure>
+          <img src="C:\Users\nitik\OneDrive\Pictures\Saved Pictures\benefits-of-smart-classrooms-1024x576.webp" alt="Students learning in a class">
+          <figcaption>Students learning together</figcaption>
+        </figure>
+        <video controls>
+          <source src="C:\Users\nitik\Downloads\5200346-uhd_3840_2160_25fps.mp4" type="video/mp4">
+        </video>
+        <audio controls>
+          <source src="C:\Users\nitik\Downloads\the_mountain-studying-593069 (1).mp3" type="audio/mpeg">
+        </audio>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I am Nitika, a computing student at Herald College. I made this Learning Platform to share the resources I use while studying Java, Python and web development.</p>
+        <ul>
+          <li>Name: Nitika</li>
+          <li>College: Herald College</li>
+          <li>Student ID: 260032</li>
+          <li>Module: 5CS045 Full Stack Web Development</li>
+          <li>Tools: Eclipse, Sublime  Text, Unity</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <aside>
+      <h2>Student Details</h2>
+      <p>Nitika Maharjan<br>Herald College<br>ID: 260032</p>
+      <h2>Announcements</h2>
+      <ul>
+        <li>33% Off In HTML Course</li>
+        <li>23% Off In Python Course</li>
+        <li>13% Off In JAVA Course</li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Learning Platform | Made by Nitika, Herald College (260032)</p>
+  </footer>
+
 </body>
 </html>
